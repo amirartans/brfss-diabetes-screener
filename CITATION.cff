@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as indicated below."
+title: "Analysis code for: Balancing predictive performance, questionnaire burden, and inference latency: a deployment-oriented machine learning framework for diabetes risk screening on BRFSS 2015"
+authors:
+  - family-names: "Naeimi Sadigh"
+    given-names: "Amir Arta"
+    orcid: "https://orcid.org/0009-0007-6858-1680"
+type: software
+version: 1.0.0
+date-released: "2026-10-24"
+license: MIT
+keywords:
+  - diabetes screening
+  - BRFSS
+  - machine learning
+  - XGBoost
+  - calibration
+  - questionnaire burden
