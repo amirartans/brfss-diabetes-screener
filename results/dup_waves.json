@@ -1,0 +1,62 @@
+[
+ {
+  "year": 2015,
+  "n": 253680,
+  "removed": 23899,
+  "pct": 9.42092399873857,
+  "neg_pct": 98.94974685133269,
+  "still_state": 2331,
+  "still_state_date": 15,
+  "still_state_date_wt": 0,
+  "prev": 15.758830022075054,
+  "prev_dedup": 17.288635700950035
+ },
+ {
+  "year": 2017,
+  "n": 275854,
+  "removed": 26142,
+  "pct": 9.476752195001705,
+  "neg_pct": 98.34748680284599,
+  "still_state": 2776,
+  "still_state_date": 11,
+  "still_state_date_wt": 0,
+  "prev": 15.952279104163797,
+  "prev_dedup": 17.449301595437944
+ },
+ {
+  "year": 2019,
+  "n": 243317,
+  "removed": 19584,
+  "pct": 8.048759437277296,
+  "neg_pct": 98.64174836601308,
+  "still_state": 1678,
+  "still_state_date": 14,
+  "still_state_date_wt": 2,
+  "prev": 16.807292544294068,
+  "prev_dedup": 18.159592013694894
+ },
+ {
+  "year": 2021,
+  "n": 236378,
+  "removed": 21405,
+  "pct": 9.055411248085694,
+  "neg_pct": 98.43961691193647,
+  "still_state": 1814,
+  "still_state_date": 8,
+  "still_state_date_wt": 0,
+  "prev": 16.578107945747913,
+  "prev_dedup": 18.07343247756695
+ },
+ {
+  "year": 2023,
+  "n": 261589,
+  "removed": 34328,
+  "pct": 13.122875961909713,
+  "neg_pct": 97.27918900023305,
+  "still_state": 3612,
+  "still_state_date": 21,
+  "still_state_date_wt": 0,
+  "prev": 17.136423932198984,
+  "prev_dedup": 19.313916598096462
+ }
+]

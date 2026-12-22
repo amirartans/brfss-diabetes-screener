@@ -1,0 +1,13 @@
+{
+ "rows_in_groups": 35086,
+ "groups": 11187,
+ "same_state_seq": 0,
+ "removed_rows": 23899,
+ "still_duplicate_with_state": 2331,
+ "still_duplicate_with_state_date": 15,
+ "still_duplicate_with_state_weight": 91,
+ "still_duplicate_with_state_date_weight": 0,
+ "still_duplicate_with_state_date_weight_race": 0,
+ "groups_multi_state_pct": 98.0870653437025,
+ "distinct_states": 53
+}

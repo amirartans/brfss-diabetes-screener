@@ -1,0 +1,29 @@
+[
+ {
+  "seed": 0,
+  "duplicates": 23344,
+  "pct": 9.202144433932514,
+  "neg_share_of_removed": 98.93762851267992,
+  "prev_all": 15.576316619362975,
+  "prev_dedup": 17.04727007502084,
+  "max_mult": 65
+ },
+ {
+  "seed": 1,
+  "duplicates": 23297,
+  "pct": 9.18361715547146,
+  "neg_share_of_removed": 98.9354852556123,
+  "prev_all": 15.769867549668874,
+  "prev_dedup": 17.256915657839336,
+  "max_mult": 63
+ },
+ {
+  "seed": 2,
+  "duplicates": 23380,
+  "pct": 9.216335540838852,
+  "neg_share_of_removed": 98.93498716852011,
+  "prev_all": 15.789971617786186,
+  "prev_dedup": 17.284845853234913,
+  "max_mult": 65
+ }
+]

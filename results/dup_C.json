@@ -1,0 +1,110 @@
+{
+ "groups": {
+  "n": 253680,
+  "unique22": 229781,
+  "unique21": 227908,
+  "rows_in_repeated_profiles": 35086,
+  "n_repeated_profiles": 11187,
+  "max_mult": 59,
+  "prev_all": 0.15758830022075054,
+  "prev_dedup": 0.17288635700950036
+ },
+ "dup_rate_by_genhlth": {
+  "1.0": 0.31265590851895186,
+  "2.0": 0.19470387499438732,
+  "3.0": 0.04658541099331095,
+  "4.0": 0.0015204307887234716,
+  "5.0": 0.0004966476285075739
+ },
+ "most_common_profile": {
+  "HighBP": 0.0,
+  "HighChol": 0.0,
+  "CholCheck": 1.0,
+  "BMI": 21.0,
+  "Smoker": 0.0,
+  "Stroke": 0.0,
+  "HeartDiseaseorAttack": 0.0,
+  "PhysActivity": 1.0,
+  "Fruits": 1.0,
+  "Veggies": 1.0,
+  "HvyAlcoholConsump": 0.0,
+  "AnyHealthcare": 1.0,
+  "NoDocbcCost": 0.0,
+  "GenHlth": 1.0,
+  "MentHlth": 0.0,
+  "PhysHlth": 0.0,
+  "DiffWalk": 0.0,
+  "Sex": 0.0,
+  "Age": 6.0,
+  "Education": 6.0,
+  "Income": 8.0,
+  "Diabetes_012": 0.0
+ },
+ "grouped": [
+  {
+   "seed": 0,
+   "n_te": 37586,
+   "prev": 0.15686691853349652,
+   "keepall_auc": 0.8295179503526573,
+   "keepall_meanp": 0.15698856115341187,
+   "keepall_on_dedup_test": 0.8152963735117769,
+   "dedup_train_auc": 0.8291342510745849,
+   "dedup_train_meanp": 0.16171088814735413,
+   "dedup_train_on_dedup_test": 0.8163021682372248,
+   "OE_keepall": 0.9992251497878468,
+   "OE_dedup": 0.9700454949610834
+  },
+  {
+   "seed": 1,
+   "n_te": 37676,
+   "prev": 0.1575273383586368,
+   "keepall_auc": 0.8286749135079106,
+   "keepall_meanp": 0.1579972803592682,
+   "keepall_on_dedup_test": 0.8151978277649254,
+   "dedup_train_auc": 0.8272906976901584,
+   "dedup_train_meanp": 0.16277320683002472,
+   "dedup_train_on_dedup_test": 0.8151198674475215,
+   "OE_keepall": 0.997025632342767,
+   "OE_dedup": 0.9677719166836475
+  },
+  {
+   "seed": 2,
+   "n_te": 38437,
+   "prev": 0.15693212269427895,
+   "keepall_auc": 0.8256749273636834,
+   "keepall_meanp": 0.15754948556423187,
+   "keepall_on_dedup_test": 0.8096683803700642,
+   "dedup_train_auc": 0.8249508638186218,
+   "dedup_train_meanp": 0.1622239351272583,
+   "dedup_train_on_dedup_test": 0.8104479135074762,
+   "OE_keepall": 0.996081466926141,
+   "OE_dedup": 0.967379582865943
+  },
+  {
+   "seed": 3,
+   "n_te": 37716,
+   "prev": 0.15977304061936579,
+   "keepall_auc": 0.8291064742380159,
+   "keepall_meanp": 0.15846620500087738,
+   "keepall_on_dedup_test": 0.8141645178860917,
+   "dedup_train_auc": 0.8281726015916933,
+   "dedup_train_meanp": 0.16321496665477753,
+   "dedup_train_on_dedup_test": 0.8144411521894157,
+   "OE_keepall": 1.0082467780337212,
+   "OE_dedup": 0.9789117008938776
+  },
+  {
+   "seed": 4,
+   "n_te": 38076,
+   "prev": 0.15650278390587247,
+   "keepall_auc": 0.827659785171584,
+   "keepall_meanp": 0.15679997205734253,
+   "keepall_on_dedup_test": 0.8120934592801528,
+   "dedup_train_auc": 0.8265818308848045,
+   "dedup_train_meanp": 0.1616343855857849,
+   "dedup_train_on_dedup_test": 0.812517892827557,
+   "OE_keepall": 0.9981046670635797,
+   "OE_dedup": 0.9682517945589683
+  }
+ ]
+}
