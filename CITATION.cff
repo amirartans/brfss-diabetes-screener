@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as indicated below."
-title: "Analysis code for: An adaptive-length diabetes risk questionnaire (BRFSS 2015-2023)"
+title: "Analysis code for: An adaptive-length diabetes risk questionnaire (BRFSS 2015-2025)"
 authors:
   - family-names: "Naeimi Sadigh"
     given-names: "Amir Arta"
     orcid: "https://orcid.org/0009-0007-6858-1680"
 type: software
-version: 2.0.0
-date-released: "2026-12-22"
+version: 3.0.0
+date-released: "2026-12-24"
 license: MIT
 keywords:
   - diabetes screening

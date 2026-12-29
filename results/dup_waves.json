@@ -58,5 +58,17 @@
   "still_state_date_wt": 0,
   "prev": 17.136423932198984,
   "prev_dedup": 19.313916598096462
+ },
+ {
+  "year": 2025,
+  "n": 201093,
+  "removed": 14899,
+  "pct": 7.409009761652569,
+  "neg_pct": 98.28847573662662,
+  "still_state": 1157,
+  "still_state_date": 7,
+  "still_state_date_wt": 0,
+  "prev": 18.38999865733765,
+  "prev_dedup": 19.724588332599332
  }
 ]

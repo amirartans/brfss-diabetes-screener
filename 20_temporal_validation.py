@@ -1,4 +1,4 @@
-"""Frozen 2015 models and frozen stopping bounds applied to BRFSS 2017, 2019, 2021 and 2023."""
+"""Frozen 2015 models and frozen stopping bounds applied to BRFSS 2017, 2019, 2021, 2023 and 2025."""
 from common import *
 d=load(); tr,va,te=grouped_split(d); J=json.load(open('results/main.json')); o=J['order']; AD=json.load(open('results/adaptive.json'))
 M={k:xgb().fit(tr[o[:k]],tr.y) for k in range(3,22)}; ML=lr().fit(tr[F],tr.y)
@@ -8,7 +8,7 @@ def adapt(T,B):
         k=int(k); s=act&((T[:,k]<L)|(T[:,k]>U)); stop[s]=k; act&=~s
     return stop,T[np.arange(n),stop]
 R=[]; pool=[]
-for y in (2017,2019,2021,2023):
+for y in (2017,2019,2021,2023,2025):
     w=pd.read_pickle(f'cdc/w{y}.pkl'); X=w[F].astype('float32'); Y=(w.Diabetes_012>0).astype(int).values; wt=w.wt.values
     T=np.zeros((len(w),22)); last=17 if y==2023 else 21
     for k in range(3,last+1): T[:,k]=M[k].predict_proba(X[o[:k]])[:,1]

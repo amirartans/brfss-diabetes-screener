@@ -2,7 +2,7 @@
 from common import *
 from scipy.stats import norm
 CH=[]
-for y in (2015,2017,2019,2021,2023):
+for y in (2015,2017,2019,2021,2023,2025):
     w=pd.read_pickle(f'cdc/w{y}.pkl'); r=dict(year=y,n=len(w)); m=lambda s:float(s.mean())
     r['female']=m(w.Sex==0); r['age_18_44']=m(w.Age<=5); r['age_45_64']=m((w.Age>=6)&(w.Age<=9)); r['age_65']=m(w.Age>=10)
     r['bmi']=[float(w.BMI.mean()),float(w.BMI.std())]; r['bmi_q']=w.BMI.quantile([.25,.5,.75]).tolist(); r['obese']=m(w.BMI>=30)

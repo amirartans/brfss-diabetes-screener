@@ -1,11 +1,12 @@
-"""Build harmonised analysis files from the raw CDC XPT files (BRFSS 2015-2023), one wave per call."""
+"""Build harmonised analysis files from the raw CDC XPT files (BRFSS 2015-2025), one wave per call."""
 import sys, glob, json, pyreadstat, numpy as np, pandas as pd
 y=int(sys.argv[1]); f=glob.glob(f'cdc/x{y}/*')[0]
 V={2015:dict(DM='DIABETE3',HighBP='_RFHYPE5',HighChol='TOLDHI2',CholCheck='_CHOLCHK',Fruits='_FRTLT1',Veggies='_VEGLT1',Alc='_RFDRHV5',Ins='HLTHPLN1',Cost='MEDCOST',Sex='SEX',Income='INCOME2'),
 2017:dict(DM='DIABETE3',HighBP='_RFHYPE5',HighChol='TOLDHI2',CholCheck='_CHOLCH1',Fruits='_FRTLT1A',Veggies='_VEGLT1A',Alc='_RFDRHV5',Ins='HLTHPLN1',Cost='MEDCOST',Sex='SEX',Income='INCOME2'),
 2019:dict(DM='DIABETE4',HighBP='_RFHYPE5',HighChol='TOLDHI2',CholCheck='_CHOLCH2',Fruits='_FRTLT1A',Veggies='_VEGLT1A',Alc='_RFDRHV7',Ins='HLTHPLN1',Cost='MEDCOST',Sex='_SEX',Income='INCOME2'),
 2021:dict(DM='DIABETE4',HighBP='_RFHYPE6',HighChol='TOLDHI3',CholCheck='_CHOLCH3',Fruits='_FRTLT1A',Veggies='_VEGLT1A',Alc='_RFDRHV7',Ins='_HLTHPLN',Cost='MEDCOST1',Sex='_SEX',Income='INCOME3'),
-2023:dict(DM='DIABETE4',HighBP='_RFHYPE6',HighChol='TOLDHI3',CholCheck='_CHOLCH3',Alc='_RFDRHV8',Ins='_HLTHPL1',Cost='MEDCOST1',Sex='_SEX',Income='INCOME3')}[y]
+2023:dict(DM='DIABETE4',HighBP='_RFHYPE6',HighChol='TOLDHI3',CholCheck='_CHOLCH3',Alc='_RFDRHV8',Ins='_HLTHPL1',Cost='MEDCOST1',Sex='_SEX',Income='INCOME3'),
+2025:dict(DM='DIABETE4',HighBP='_RFHYPE6',HighChol='TOLDHI3',CholCheck='_CHOLCH3',Fruits='_FRTLT1A',Veggies='_VEGLT1A',Alc='_RFDRHV9',Ins='_HLTHPL2',Cost='MEDCOST1',Sex='_SEX',Income='INCOME3')}[y]
 same=dict(BMI='_BMI5',Smoker='SMOKE100',Stroke='CVDSTRK3',HD='_MICHD',PhysActivity='_TOTINDA',GenHlth='GENHLTH',MentHlth='MENTHLTH',PhysHlth='PHYSHLTH',DiffWalk='DIFFWALK',Age='_AGEG5YR',Education='EDUCA',
   race='_IMPRACE' if y>2015 else '_RACE',wt='_LLCPWT',state='_STATE',seq='SEQNO',idate='IDATE',strat='_STSTR')
 m={**V,**same}; r,_=pyreadstat.read_xport(f,usecols=list(set(m.values())),encoding='latin1')
